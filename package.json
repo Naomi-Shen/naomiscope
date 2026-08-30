@@ -1,0 +1,12 @@
+{
+  "name": "naomiscope",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Naomiscope — Naomi 的游戏室（to play & played）",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
